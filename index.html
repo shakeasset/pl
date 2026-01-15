@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>TokenTech – Farby Specjalistyczne</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --green: #36c27a;
+            --dark: #1f3b3a;
+            --light: #f7f7f7;
+            --gray: #777;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #fff;
+            color: #222;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 40px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--dark);
+        }
+
+        .logo span {
+            color: var(--green);
+        }
+
+        .search {
+            flex: 1;
+            margin: 0 40px;
+            position: relative;
+        }
+
+        .search input {
+            width: 100%;
+            padding: 12px 45px 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .search::after {
+            content: "🔍";
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #555;
+        }
+
+        .icons {
+            display: flex;
+            gap: 25px;
+            color: #333;
+        }
+
+        /* ===== NAV ===== */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            padding: 15px 20px;
+            background: #fff;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        nav a:hover {
+            color: var(--green);
+        }
+
+        /* ===== LAYOUT ===== */
+        .container {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        /* ===== SIDEBAR ===== */
+        aside {
+            border-right: 1px solid #eee;
+            padding-right: 20px;
+        }
+
+        aside h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .categories a {
+            display: block;
+            padding: 10px 0;
+            color: #333;
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+
+        .categories a.active {
+            color: var(--green);
+            font-weight: bold;
+        }
+
+        /* ===== CONTENT ===== */
+        .breadcrumbs {
+            font-size: 13px;
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+
+        .banner {
+            background: linear-gradient(120deg, #fff 60%, var(--dark) 60%);
+            border: 1px solid #e5e5e5;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .banner .old {
+            font-size: 26px;
+            color: #555;
+        }
+
+        .banner .arrow {
+            font-size: 40px;
+            color: var(--green);
+        }
+
+        .banner .new {
+            font-size: 30px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            line-height: 1.7;
+            color: #444;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 900px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            aside {
+                border-right: none;
+                padding-right: 0;
+            }
+
+            .banner {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="top-bar">
+        <div class="logo">TOKEN<span>TECH</span></div>
+
+        <div class="search">
+            <input type="text" placeholder="Wpisz czego szukasz...">
+        </div>
+
+        <div class="icons">
+            <div>📞 Kontakt</div>
+            <div>👤 Konto</div>
+            <div>🛒 Koszyk</div>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#">🛡 Antykorozja</a>
+        <a href="#">🔥 Ogniochronne</a>
+        <a href="#">🧱 Posadzki żywiczne</a>
+        <a href="#">🏠 Dachy</a>
+        <a href="#">💧 Zbiorniki i baseny</a>
+        <a href="#">🌿 Tarasy i balkony</a>
+        <a href="#">🎨 Farby higieniczne</a>
+        <a href="#">🏗 Elewacje i wnętrza</a>
+        <a href="#">🧰 Akcesoria</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <aside>
+        <h3>KATEGORIE</h3>
+        <div class="categories">
+            <a href="#" class="active">Aktualności (3)</a>
+            <a href="#">Hydroizolacja dachów (19)</a>
+            <a href="#">Hydroizolacja balkonów i tarasów (7)</a>
+            <a href="#">Posadzki żywiczne (41)</a>
+            <a href="#">Powłoki antykorozyjne (15)</a>
+            <a href="#">Baseny i zbiorniki (8)</a>
+        </div>
+    </aside>
+
+    <section>
+        <div class="breadcrumbs">
+            Strona główna / Blog / Aktualności
+        </div>
+
+        <div class="banner">
+            <div class="old">FARBY<br>SPECJALISTYCZNE</div>
+            <div class="arrow">➜</div>
+            <div class="new">TOKENTECH</div>
+        </div>
+
+        <h1>TokenTech nową nazwą marki Farby Specjalistyczne</h1>
+
+        <div class="content">
+            <p>
+                Informujemy, że marka Farby Specjalistyczne zmienia nazwę na TokenTech.
+                Nowa identyfikacja wizualna podkreśla nowoczesność, trwałość oraz
+                specjalistyczny charakter oferowanych rozwiązań.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
